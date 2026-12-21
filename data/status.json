@@ -1,7 +1,7 @@
 {
-  "last_run_at": "2026-12-20T15:34:00+09:00",
+  "last_run_at": "2026-12-21T16:21:25+09:00",
   "result": "ok",
   "note": "2026年12月ページを取得",
-  "rows_written": 0,
-  "latest_observed_date": "2026-12-01"
+  "rows_written": 7,
+  "latest_observed_date": "2026-12-21"
 }
