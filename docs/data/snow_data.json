@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:21:25+09:00",
+  "generated_at": "2026-12-22T16:37:00+09:00",
   "source_url": "https://www.city.myoko.niigata.jp/docs/89049.html",
   "season": "2026-27",
   "season_status": "in-season",
@@ -10,21 +10,21 @@
     "関山"
   ],
   "latest": {
-    "observed_date": "2026-12-21",
+    "observed_date": "2026-12-22",
     "by_location": {
       "新井消防署": {
-        "snowdepth_cm": 0,
+        "snowdepth_cm": null,
         "snowdepth_diff_cm": null,
         "snowfall_cm": null
       },
       "頸南消防署": {
-        "snowdepth_cm": 19,
-        "snowdepth_diff_cm": 18,
+        "snowdepth_cm": 12,
+        "snowdepth_diff_cm": -7,
         "snowfall_cm": null
       },
       "関山": {
-        "snowdepth_cm": 9,
-        "snowdepth_diff_cm": 9,
+        "snowdepth_cm": null,
+        "snowdepth_diff_cm": null,
         "snowfall_cm": null
       }
     }
@@ -81,7 +81,8 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "新井消防署": {
       "snowfall_cm": [
@@ -135,6 +136,7 @@
         null,
         null,
         0,
+        null,
         null
       ],
       "snowdepth_cm": [
@@ -188,7 +190,8 @@
         null,
         null,
         null,
-        0
+        0,
+        null
       ]
     },
     "頸南消防署": {
@@ -243,6 +246,7 @@
         null,
         1,
         18,
+        null,
         null
       ],
       "snowdepth_cm": [
@@ -296,7 +300,8 @@
         null,
         null,
         1,
-        19
+        19,
+        12
       ]
     },
     "関山": {
@@ -351,6 +356,7 @@
         null,
         null,
         9,
+        null,
         null
       ],
       "snowdepth_cm": [
@@ -404,7 +410,8 @@
         null,
         null,
         null,
-        9
+        9,
+        null
       ]
     }
   },
